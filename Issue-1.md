@@ -1,0 +1,1 @@
+[Issue 1: Eliminate the use of alert() to improve User Experience and uniformize how information is displayed](https://github.com/AfonsoCunha/AR.js/wiki/AR.js-Improvement)
