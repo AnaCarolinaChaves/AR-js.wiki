@@ -1,0 +1,1 @@
+[Issue 2: Prompt asking to grant permission when permission windows appears](https://github.com/AnaCarolinaChaves/AR.js/wiki/Issue-2)
